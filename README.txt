@@ -1,12 +1,7 @@
-Sora — Android web app (renamed from FitDay Next v14)
+Sora v17 – Eight-Exercise PPL Workouts
 
-Install as a NEW app using GitHub Pages:
-1. On your previous FitDay app, export your JSON backup under Progress.
-2. Create a PUBLIC GitHub repository named sora-fitness (or another name).
-3. Extract this ZIP; upload the seven files directly to the repository root (do not upload the ZIP or a nested folder).
-4. GitHub Settings > Pages > Deploy from a branch > main > /(root) > Save.
-5. Wait until Actions reports a successful deployment; open the published Pages URL.
-6. On Android Chrome: three-dot menu > Add to Home screen > Install (wording may vary).
-7. On first run, import your old FitDay JSON backup if desired, or start fresh.
+Home and Gym each offer Push/Pull/Legs workouts with 8 distinct exercises per session. The last three movements are optional accessories so beginners can start with 4–5. The app retains calendar, logs, nutrition, backups and custom routines.
 
-Sora is a Progressive Web App, not an Android APK. Your entries remain locally saved to this site's storage unless you export and keep a backup. Uploading to a different address does not automatically migrate data. The app retains the existing FitDay backup format and internal storage key for compatibility.
+To update, back up your current app first, then upload the contents of this folder to the same GitHub Pages publishing directory. Keep the same URL to retain local data. Do not upload a nested folder.
+
+Note: Home pull movements without equipment provide limited resistance for back hypertrophy.
