@@ -1,12 +1,12 @@
 {
-  "name": "Sora — Home & Gym Fitness",
+  "name": "Sora \u2014 Great Wave Fitness",
   "short_name": "Sora",
-  "description": "Sora fitness: workout calendar, home and gym training, nutrition and progress tracking",
+  "description": "Great Wave fitness and wellness app with workout history and progress reports",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f3f5f0",
-  "theme_color": "#102420",
+  "background_color": "#eaf2f5",
+  "theme_color": "#10283b",
   "icons": [
     {
       "src": "icon-192.png",

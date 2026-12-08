@@ -1,7 +1,5 @@
-Sora v17 – Eight-Exercise PPL Workouts
+Sora v24 — Auto Progression Coach
 
-Home and Gym each offer Push/Pull/Legs workouts with 8 distinct exercises per session. The last three movements are optional accessories so beginners can start with 4–5. The app retains calendar, logs, nutrition, backups and custom routines.
+Upload all extracted files to the ROOT of your existing GitHub Pages repository. Export a JSON backup from Sora first. Keep the same URL and browser to preserve local workout records.
 
-To update, back up your current app first, then upload the contents of this folder to the same GitHub Pages publishing directory. Keep the same URL to retain local data. Do not upload a nested folder.
-
-Note: Home pull movements without equipment provide limited resistance for back hypertrophy.
+Progression uses previously logged reps and weights. It chooses a working weight per exercise and increases it only when multiple sets across two sessions reach the target, by no more than 5 percent per step (rounded down to 2.5 lb increments). It holds targets after difficult sessions or poor recovery. No unlogged exercise gets an invented starting weight. The next planned numbers are editable and do NOT count as completed reps until saved.
